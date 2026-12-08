@@ -19,6 +19,8 @@
 
 [Climate Portfolio: Barren-Ground Caribou Migration and Habitat](portfolio_post/06-caribou-migration.html)
 
+[Final Portfolio: The Sustainability and Impact of Qosh Tepa Irrigation Project](portfolio_post/07-qtip-post.html)
+
 
 ***
 *Email: saad.hakim@colorado.edu*
